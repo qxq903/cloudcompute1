@@ -1,0 +1,73 @@
+{"timestamp": "2025-06-04 20:58:05", "message": "日志系统初始化完成", "details": {"time": "2025-06-04 20:58:05"}}
+{"timestamp": "2025-06-04 20:58:05", "message": "初始化应用", "details": {}}
+{"timestamp": "2025-06-04 20:58:05", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 32, "cmd_preview": "*2\r\n$3\r\nGET\r\n$12\r\nllm_backends\r\n"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "接收到RESP响应", "details": {"response_length": 440, "response_preview": "$432\r\n[{\"api_key\":\"sk-ayxuxutzfubgbwrlsjjnfdfqnwmn"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "开始解码RESP数据", "details": {"data_length": 440, "data_prefix": "$432\r\n[{\"api_key\":\"sk-ayxuxutzfubgbwrlsjjnfdfqnwmn"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "RAFT GET结果", "details": {"key": "llm_backends", "result_type": "list", "result_preview": "[{'api_key': 'sk-ayxuxutzfubgbwrlsjjnfdfqnwmnqwbvnhwdvrdhhfeeggqi', 'base_url': 'https://api.silicon"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "RESP解码通用错误", "details": {"error": "'list' object has no attribute 'strip'", "data_type": "list", "data_sample": "[{'api_key': 'sk-ayxuxutzfubgbwrlsjjnfdfqnwmnqwbvnhwdvrdhhfeeggqi', 'base_url': 'https://api.silicon"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "后端初始化完成", "details": {"数量": 2, "来源": "存储"}}
+{"timestamp": "2025-06-04 20:58:06", "message": "应用初始化完成", "details": {}}
+{"timestamp": "2025-06-04 20:58:06", "message": "启动Web服务器", "details": {"host": "0.0.0.0", "port": 5000}}
+{"timestamp": "2025-06-04 20:58:31", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "接收到RESP响应", "details": {"response_length": 13, "response_preview": "*1\r\n$3\r\nnil\r\n"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "开始解码RESP数据", "details": {"data_length": 13, "data_prefix": "*1\r\n$3\r\nnil\r\n"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "RAFT GET结果", "details": {"key": "client_6323", "result_type": "str", "result_preview": "*1\r\n$3\r\nnil\r\n"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "开始解码RESP数据", "details": {"data_length": 13, "data_prefix": "*1\r\n$3\r\nnil\r\n"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "获取聊天历史", "details": {"client_id": "client_6323"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "用户发送消息", "details": {"client_id": "client_6323", "message": "成语接龙，从你开始"}}
+{"timestamp": "2025-06-04 20:58:31", "message": "选择后端", "details": {"id": 0, "base_url": "https://api.siliconflow.cn", "model": "Qwen/Qwen3-8B", "权重": 1}}
+{"timestamp": "2025-06-04 20:58:31", "message": "OpenAI初始化异常，使用requests回退", "details": {"error": "Client.__init__() got an unexpected keyword argument 'proxies'"}}
+{"timestamp": "2025-06-04 20:58:39", "message": "模型响应完成", "details": {"client_id": "client_6323", "耗时": "7.33秒"}}
+{"timestamp": "2025-06-04 20:58:39", "message": "保存聊天历史", "details": {"client_id": "client_6323", "消息数量": 2}}
+{"timestamp": "2025-06-04 20:58:39", "message": "编码SET命令", "details": {"key": "client_6323", "key_length": 11, "value_length": 1207, "value_preview": "[{\"role\": \"user\", \"content\": \"\\u6210\\u8bed\\u63a5\\u"}}
+{"timestamp": "2025-06-04 20:58:39", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 1247, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$1207\r\n[{\"role\": \"u"}}
+{"timestamp": "2025-06-04 20:58:39", "message": "接收到RESP响应", "details": {"response_length": 5, "response_preview": "+OK\r\n"}}
+{"timestamp": "2025-06-04 20:58:39", "message": "SET命令成功", "details": {"key": "client_6323"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "接收到RESP响应", "details": {"response_length": 343, "response_preview": "$681\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"con"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "开始解码RESP数据", "details": {"data_length": 343, "data_prefix": "$681\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"con"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "RESP解码错误：内容长度超出数据范围", "details": {"declared_length": 681, "actual_length": 337}}
+{"timestamp": "2025-06-04 20:59:10", "message": "RAFT GET结果", "details": {"key": "client_6323", "result_type": "str", "result_preview": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":\"\\n\\n好的！让我们来玩成语接龙。首先，我需要选择一个成语作为起点。假设我以“一马当先”开始，那么"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "开始解码RESP数据", "details": {"data_length": 337, "data_prefix": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "获取聊天历史", "details": {"client_id": "client_6323"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "用户发送消息", "details": {"client_id": "client_6323", "message": "先礼后兵"}}
+{"timestamp": "2025-06-04 20:59:10", "message": "选择后端", "details": {"id": 0, "base_url": "https://api.siliconflow.cn", "model": "Qwen/Qwen3-8B", "权重": 1}}
+{"timestamp": "2025-06-04 20:59:10", "message": "OpenAI初始化异常，使用requests回退", "details": {"error": "Client.__init__() got an unexpected keyword argument 'proxies'"}}
+{"timestamp": "2025-06-04 20:59:16", "message": "模型响应完成", "details": {"client_id": "client_6323", "耗时": "6.44秒"}}
+{"timestamp": "2025-06-04 20:59:16", "message": "保存聊天历史", "details": {"client_id": "client_6323", "消息数量": 4}}
+{"timestamp": "2025-06-04 20:59:16", "message": "编码SET命令", "details": {"key": "client_6323", "key_length": 11, "value_length": 1839, "value_preview": "[{\"content\": \"\\u6210\\u8bed\\u63a5\\u9f99\\uff0c\\u4ece"}}
+{"timestamp": "2025-06-04 20:59:16", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 1879, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$1839\r\n[{\"content\":"}}
+{"timestamp": "2025-06-04 20:59:16", "message": "接收到RESP响应", "details": {"response_length": 5, "response_preview": "+OK\r\n"}}
+{"timestamp": "2025-06-04 20:59:16", "message": "SET命令成功", "details": {"key": "client_6323"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "接收到RESP响应", "details": {"response_length": 552, "response_preview": "$1054\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"co"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "开始解码RESP数据", "details": {"data_length": 552, "data_prefix": "$1054\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"co"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "RESP解码错误：内容长度超出数据范围", "details": {"declared_length": 1054, "actual_length": 545}}
+{"timestamp": "2025-06-04 20:59:45", "message": "RAFT GET结果", "details": {"key": "client_6323", "result_type": "str", "result_preview": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":\"\\n\\n好的！让我们来玩成语接龙。首先，我需要选择一个成语作为起点。假设我以“一马当先”开始，那么"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "开始解码RESP数据", "details": {"data_length": 545, "data_prefix": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "获取聊天历史", "details": {"client_id": "client_6323"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "用户发送消息", "details": {"client_id": "client_6323", "message": "刃行千里"}}
+{"timestamp": "2025-06-04 20:59:45", "message": "选择后端", "details": {"id": 1, "base_url": "https://api.siliconflow.cn", "model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B", "权重": 1}}
+{"timestamp": "2025-06-04 20:59:45", "message": "OpenAI初始化异常，使用requests回退", "details": {"error": "Client.__init__() got an unexpected keyword argument 'proxies'"}}
+{"timestamp": "2025-06-04 20:59:58", "message": "模型响应完成", "details": {"client_id": "client_6323", "耗时": "12.67秒"}}
+{"timestamp": "2025-06-04 20:59:58", "message": "保存聊天历史", "details": {"client_id": "client_6323", "消息数量": 6}}
+{"timestamp": "2025-06-04 20:59:58", "message": "编码SET命令", "details": {"key": "client_6323", "key_length": 11, "value_length": 2631, "value_preview": "[{\"content\": \"\\u6210\\u8bed\\u63a5\\u9f99\\uff0c\\u4ece"}}
+{"timestamp": "2025-06-04 20:59:58", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 2671, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$2631\r\n[{\"content\":"}}
+{"timestamp": "2025-06-04 20:59:58", "message": "接收到RESP响应", "details": {"response_length": 5, "response_preview": "+OK\r\n"}}
+{"timestamp": "2025-06-04 20:59:58", "message": "SET命令成功", "details": {"key": "client_6323"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "接收到RESP响应", "details": {"response_length": 804, "response_preview": "$1516\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"co"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "开始解码RESP数据", "details": {"data_length": 804, "data_prefix": "$1516\r\n[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"co"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "RESP解码错误：内容长度超出数据范围", "details": {"declared_length": 1516, "actual_length": 797}}
+{"timestamp": "2025-06-04 21:01:06", "message": "RAFT GET结果", "details": {"key": "client_6323", "result_type": "str", "result_preview": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":\"\\n\\n好的！让我们来玩成语接龙。首先，我需要选择一个成语作为起点。假设我以“一马当先”开始，那么"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "开始解码RESP数据", "details": {"data_length": 797, "data_prefix": "[{\"content\":\"成语接龙，从你开始\",\"role\":\"user\"},{\"content\":"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "获取聊天历史", "details": {"client_id": "client_6323"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "用户发送消息", "details": {"client_id": "client_6323", "message": "错了，行云流水接不上刃行千里"}}
+{"timestamp": "2025-06-04 21:01:06", "message": "选择后端", "details": {"id": 1, "base_url": "https://api.siliconflow.cn", "model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B", "权重": 1}}
+{"timestamp": "2025-06-04 21:01:06", "message": "OpenAI初始化异常，使用requests回退", "details": {"error": "Client.__init__() got an unexpected keyword argument 'proxies'"}}
+{"timestamp": "2025-06-04 21:01:20", "message": "模型响应完成", "details": {"client_id": "client_6323", "耗时": "13.86秒"}}
+{"timestamp": "2025-06-04 21:01:20", "message": "保存聊天历史", "details": {"client_id": "client_6323", "消息数量": 8}}
+{"timestamp": "2025-06-04 21:01:20", "message": "编码SET命令", "details": {"key": "client_6323", "key_length": 11, "value_length": 3808, "value_preview": "[{\"content\": \"\\u6210\\u8bed\\u63a5\\u9f99\\uff0c\\u4ece"}}
+{"timestamp": "2025-06-04 21:01:20", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 3848, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$3808\r\n[{\"content\":"}}
+{"timestamp": "2025-06-04 21:01:20", "message": "接收到RESP响应", "details": {"response_length": 5, "response_preview": "+OK\r\n"}}
+{"timestamp": "2025-06-04 21:01:20", "message": "SET命令成功", "details": {"key": "client_6323"}}

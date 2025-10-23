@@ -1,0 +1,47 @@
+{"timestamp": "2025-10-22 19:27:30", "message": "日志系统初始化完成", "details": {"time": "2025-10-22 19:27:30"}}
+{"timestamp": "2025-10-22 19:27:30", "message": "初始化应用", "details": {}}
+{"timestamp": "2025-10-22 19:27:30", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 32, "cmd_preview": "*2\r\n$3\r\nGET\r\n$12\r\nllm_backends\r\n"}}
+{"timestamp": "2025-10-22 19:27:32", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:27:32", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 32, "cmd_preview": "*2\r\n$3\r\nGET\r\n$12\r\nllm_backends\r\n"}}
+{"timestamp": "2025-10-22 19:27:34", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:27:34", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 32, "cmd_preview": "*2\r\n$3\r\nGET\r\n$12\r\nllm_backends\r\n"}}
+{"timestamp": "2025-10-22 19:27:37", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:27:37", "message": "开始解码RESP数据", "details": {"data_length": 35, "data_prefix": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
+{"timestamp": "2025-10-22 19:27:37", "message": "RAFT GET结果", "details": {"key": "llm_backends", "result_type": "None", "result_preview": "None"}}
+{"timestamp": "2025-10-22 19:27:37", "message": "开始解码RESP数据", "details": {"data_length": 35, "data_prefix": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
+{"timestamp": "2025-10-22 19:27:37", "message": "后端初始化完成", "details": {"数量": 0, "来源": "默认配置"}}
+{"timestamp": "2025-10-22 19:27:37", "message": "应用初始化完成", "details": {}}
+{"timestamp": "2025-10-22 19:27:37", "message": "启动Web服务器", "details": {"host": "0.0.0.0", "port": 5000}}
+{"timestamp": "2025-10-22 19:36:17", "message": "编码SET命令", "details": {"key": "llm_backends", "key_length": 12, "value_length": 188, "value_preview": "[{\"base_url\": \"https://api.deepseek.com\", \"model\":"}}
+{"timestamp": "2025-10-22 19:36:17", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 228, "cmd_preview": "*3\r\n$3\r\nSET\r\n$12\r\nllm_backends\r\n$188\r\n[{\"base_url\""}}
+{"timestamp": "2025-10-22 19:36:19", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:36:19", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 228, "cmd_preview": "*3\r\n$3\r\nSET\r\n$12\r\nllm_backends\r\n$188\r\n[{\"base_url\""}}
+{"timestamp": "2025-10-22 19:36:21", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:36:21", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 228, "cmd_preview": "*3\r\n$3\r\nSET\r\n$12\r\nllm_backends\r\n$188\r\n[{\"base_url\""}}
+{"timestamp": "2025-10-22 19:36:23", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:36:23", "message": "SET命令可能失败", "details": {"key": "llm_backends", "response": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
+{"timestamp": "2025-10-22 19:36:23", "message": "添加新后端", "details": {"base_url": "https://api.deepseek.com", "model": "1"}}
+{"timestamp": "2025-10-22 19:36:34", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-10-22 19:36:36", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:36:36", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-10-22 19:36:38", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:36:38", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 31, "cmd_preview": "*2\r\n$3\r\nGET\r\n$11\r\nclient_6323\r\n"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:36:40", "message": "开始解码RESP数据", "details": {"data_length": 35, "data_prefix": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "RAFT GET结果", "details": {"key": "client_6323", "result_type": "None", "result_preview": "None"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "开始解码RESP数据", "details": {"data_length": 35, "data_prefix": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "获取聊天历史", "details": {"client_id": "client_6323"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "用户发送消息", "details": {"client_id": "client_6323", "message": "你好"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "选择后端", "details": {"id": 0, "base_url": "https://api.deepseek.com", "model": "1", "权重": 1}}
+{"timestamp": "2025-10-22 19:36:40", "message": "未安装OpenAI包，将使用requests实现兼容", "details": {}}
+{"timestamp": "2025-10-22 19:36:40", "level": "ERROR", "message": "API调用失败", "details": {"error": "API调用失败: HTTP 400 - Model Not Exist"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "模型响应完成", "details": {"client_id": "client_6323", "耗时": "0.32秒"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "保存聊天历史", "details": {"client_id": "client_6323", "消息数量": 2}}
+{"timestamp": "2025-10-22 19:36:40", "message": "编码SET命令", "details": {"key": "client_6323", "key_length": 11, "value_length": 200, "value_preview": "[{\"role\": \"user\", \"content\": \"\\u4f60\\u597d\"}, {\"ro"}}
+{"timestamp": "2025-10-22 19:36:40", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 239, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$200\r\n[{\"role\": \"us"}}
+{"timestamp": "2025-10-22 19:36:42", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:36:42", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8001, "cmd_length": 239, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$200\r\n[{\"role\": \"us"}}
+{"timestamp": "2025-10-22 19:36:44", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8001}}
+{"timestamp": "2025-10-22 19:36:44", "message": "发送RESP命令", "details": {"host": "127.0.0.1", "port": 8002, "cmd_length": 239, "cmd_preview": "*3\r\n$3\r\nSET\r\n$11\r\nclient_6323\r\n$200\r\n[{\"role\": \"us"}}
+{"timestamp": "2025-10-22 19:36:46", "message": "连接到Raft节点被拒绝", "details": {"host": "127.0.0.1", "port": 8002}}
+{"timestamp": "2025-10-22 19:36:46", "message": "SET命令可能失败", "details": {"key": "client_6323", "response": "$-1\r\nERROR:所有Raft节点均无法连接，请检查服务器状态\r\n"}}
